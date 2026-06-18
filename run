@@ -1,0 +1,14 @@
+# Install
+npm install
+
+# Create env
+echo "VITE_GROQ_API_KEY=YOUR_KEY" > .env
+
+# Run
+npm run dev
+
+# Build
+npm run build
+
+# Preview
+npm run preview
